@@ -1,0 +1,97 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+
+body{
+    background-color: lightblue;
+    text-align: center;
+    
+}
+#title{
+    margin-top: 5vh;
+}
+.container{
+    height:70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap:1.5vmin
+}
+
+.box{
+    height: 18vmin;
+    width:18vmin;
+    background-color: navy;
+    border-radius: 1rem;
+    border: none;
+    box-shadow:0 1rem 1rem 1rem rgba(0, 0, 0, 0.1);
+    font-size: 8vmin;
+    color:white
+}
+#reset-btn{
+    padding: 1rem;
+    font-size: 1.5rem;
+    border-radius: 1rem;
+    border:none;
+    background-color: navy;
+    color:white;
+}
+
+#new-game{
+    padding: 1rem;
+    font-size: 1.5rem;
+    border-radius: 1rem;
+    border:none;
+    background-color: navy;
+    color:white;
+}
+
+
+.winner-container {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    z-index: 1000;
+}
+
+
+.winner-container:not(.hidden) {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+.winner-container h1 {
+    background-color: navy;
+    color: white;
+    padding: 2rem 4rem;
+    font-size: 3.5rem;
+    border-radius: 2rem;
+    box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, 0.4);
+    cursor: pointer;
+    user-select: none;
+    text-align: center;
+    max-width: 80%;
+}
+
+
+.winner-container h1:active {
+    transform: scale(0.95);
+}
+
